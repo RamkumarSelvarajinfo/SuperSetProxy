@@ -1,0 +1,6 @@
+@SuperSetProxy_HostAddress = http://localhost:5236
+
+GET {{SuperSetProxy_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
